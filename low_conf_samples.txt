@@ -1,1 +1,0 @@
-data/final_version/train_data/cropped_by_yolo/Normal/Normal 529_left.jpg
